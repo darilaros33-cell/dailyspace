@@ -1,0 +1,9 @@
+{
+  "name": "daily-space-fashion-catalog-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weekly import of the public Livostyle women's fashion catalogue into Daily Space Firestore.",
+  "scripts": {"sync": "node scripts/sync-catalogue.mjs"},
+  "dependencies": {"firebase-admin": "^13.0.0"}
+}
