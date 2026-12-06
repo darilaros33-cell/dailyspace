@@ -40,5 +40,5 @@ jobs:
         env:
           FIREBASE_PROJECT_ID: dailyspace-51906
           MAX_CATALOG_AGE_DAYS: '10'
-        run: node sync-catalogue.mjs
+        run: node scripts/sync-catalogue.mjs
 
