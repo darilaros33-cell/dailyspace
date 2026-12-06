@@ -3,7 +3,7 @@ name: Daily Space Fashion Catalogue Sync
 
 on:
   schedule:
-    - cron: '30 6 * * 0'
+  - cron: '30 7 * * *'
   workflow_dispatch:
 
 permissions:
